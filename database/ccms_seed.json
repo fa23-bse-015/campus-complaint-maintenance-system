@@ -1,0 +1,76 @@
+{
+  "formatVersion": 1,
+  "categories": [
+    { "id": 1, "name": "Classroom" },
+    { "id": 2, "name": "Laboratory" },
+    { "id": 3, "name": "Furniture" },
+    { "id": 4, "name": "Electricity" },
+    { "id": 5, "name": "Internet Connectivity" }
+  ],
+  "users": [
+    {
+      "id": 1,
+      "full_name": "System Administrator",
+      "reg_no": null,
+      "email": "admin@cui.edu.pk",
+      "password_hash": "$2a$10$0Nzfrz5G/WMvcuiNyl8T4.iR5eQAsTbfhXLTHWegubrFBqaSq.8zu",
+      "role": "admin",
+      "created_at": "2026-12-15 05:21:39"
+    },
+    {
+      "id": 2,
+      "full_name": "Amna Khan",
+      "reg_no": "FA23-BSE-015",
+      "email": "student@cui.edu.pk",
+      "password_hash": "$2a$10$6r24vn3vWVMbufbVRjk3o.AdMVy7586yBNCBdA9TQOD8XdMM2ETqu",
+      "role": "student",
+      "created_at": "2026-12-15 05:21:39"
+    },
+    {
+      "id": 3,
+      "full_name": "Saira Raza",
+      "reg_no": "FA23-BSE-032",
+      "email": "saira@cui.edu.pk",
+      "password_hash": "$2a$10$6r24vn3vWVMbufbVRjk3o.AdMVy7586yBNCBdA9TQOD8XdMM2ETqu",
+      "role": "student",
+      "created_at": "2026-12-15 05:21:39"
+    },
+    {
+      "id": 4,
+      "full_name": "Ali Hassan",
+      "reg_no": "FA23-BSE-044",
+      "email": "ali@cui.edu.pk",
+      "password_hash": "$2a$10$6r24vn3vWVMbufbVRjk3o.AdMVy7586yBNCBdA9TQOD8XdMM2ETqu",
+      "role": "student",
+      "created_at": "2026-12-15 05:21:39"
+    }
+  ],
+  "complaints": [
+    { "id": 1, "student_id": 2, "category_id": 1, "title": "Projector not working in Room C-12", "description": "The projector shows no display and the HDMI port seems damaged.", "location": "Block C, Room C-12", "priority": "High", "status": "In Progress", "created_at": "2026-12-15 05:21:39", "updated_at": "2026-12-15 05:21:39" },
+    { "id": 2, "student_id": 2, "category_id": 4, "title": "Frequent power outage in lab corridor", "description": "Lights and sockets go off several times every day.", "location": "Computer Lab 2", "priority": "High", "status": "Pending", "created_at": "2026-12-15 05:21:39", "updated_at": "2026-12-15 05:21:39" },
+    { "id": 3, "student_id": 3, "category_id": 5, "title": "Wi-Fi extremely slow in library", "description": "Internet speed drops below usable levels after 11 AM.", "location": "Central Library", "priority": "Medium", "status": "Resolved", "created_at": "2026-12-15 05:21:39", "updated_at": "2026-12-15 05:21:39" },
+    { "id": 4, "student_id": 3, "category_id": 3, "title": "Broken chairs in Room A-04", "description": "Six chairs have broken armrests and unstable legs.", "location": "Block A, Room A-04", "priority": "Low", "status": "Pending", "created_at": "2026-12-15 05:21:39", "updated_at": "2026-12-15 05:21:39" },
+    { "id": 5, "student_id": 4, "category_id": 2, "title": "Lab PCs not booting", "description": "Four PCs in the Networks lab fail to boot into the OS.", "location": "Networks Lab", "priority": "High", "status": "Resolved", "created_at": "2026-12-15 05:21:39", "updated_at": "2026-12-15 05:21:39" },
+    { "id": 6, "student_id": 4, "category_id": 1, "title": "Air conditioner leaking water", "description": "Water drips onto the front row seats during lectures.", "location": "Block B, Room B-07", "priority": "Medium", "status": "Rejected", "created_at": "2026-12-15 05:21:39", "updated_at": "2026-12-15 05:21:39" },
+    { "id": 7, "student_id": 2, "category_id": 5, "title": "No internet in hostel common room", "description": "Wi-Fi signal is not available at all.", "location": "Hostel Block 1", "priority": "Medium", "status": "Pending", "created_at": "2026-12-15 05:21:39", "updated_at": "2026-12-15 05:21:39" },
+    { "id": 8, "student_id": 2, "category_id": 3, "title": "Broken chairs in Room A-09", "description": "Several chairs have broken legs and are unsafe for students.", "location": "Block A, Room A-09", "priority": "High", "status": "In Progress", "created_at": "2026-12-15 05:21:45", "updated_at": "2026-12-15 05:21:49" },
+    { "id": 9, "student_id": 2, "category_id": 3, "title": "Broken chairs in Room A-09", "description": "Several chairs have broken legs and are unsafe for students.", "location": "Block A, Room A-09", "priority": "High", "status": "In Progress", "created_at": "2026-12-15 05:22:03", "updated_at": "2026-12-15 05:22:07" }
+  ],
+  "status_history": [
+    { "id": 1, "complaint_id": 1, "old_status": null, "new_status": "Pending", "remarks": "Complaint submitted", "changed_by": 2, "changed_at": "2026-12-15 05:21:39" },
+    { "id": 2, "complaint_id": 1, "old_status": "Pending", "new_status": "In Progress", "remarks": "Technician assigned", "changed_by": 1, "changed_at": "2026-12-15 05:21:39" },
+    { "id": 3, "complaint_id": 2, "old_status": null, "new_status": "Pending", "remarks": "Complaint submitted", "changed_by": 2, "changed_at": "2026-12-15 05:21:39" },
+    { "id": 4, "complaint_id": 3, "old_status": null, "new_status": "Pending", "remarks": "Complaint submitted", "changed_by": 3, "changed_at": "2026-12-15 05:21:39" },
+    { "id": 5, "complaint_id": 3, "old_status": "Pending", "new_status": "Resolved", "remarks": "Access point replaced", "changed_by": 1, "changed_at": "2026-12-15 05:21:39" },
+    { "id": 6, "complaint_id": 4, "old_status": null, "new_status": "Pending", "remarks": "Complaint submitted", "changed_by": 3, "changed_at": "2026-12-15 05:21:39" },
+    { "id": 7, "complaint_id": 5, "old_status": null, "new_status": "Pending", "remarks": "Complaint submitted", "changed_by": 4, "changed_at": "2026-12-15 05:21:39" },
+    { "id": 8, "complaint_id": 5, "old_status": "Pending", "new_status": "Resolved", "remarks": "OS re-installed", "changed_by": 1, "changed_at": "2026-12-15 05:21:39" },
+    { "id": 9, "complaint_id": 6, "old_status": null, "new_status": "Pending", "remarks": "Complaint submitted", "changed_by": 4, "changed_at": "2026-12-15 05:21:39" },
+    { "id": 10, "complaint_id": 6, "old_status": "Pending", "new_status": "Rejected", "remarks": "Duplicate of an existing ticket", "changed_by": 1, "changed_at": "2026-12-15 05:21:39" },
+    { "id": 11, "complaint_id": 7, "old_status": null, "new_status": "Pending", "remarks": "Complaint submitted", "changed_by": 2, "changed_at": "2026-12-15 05:21:39" },
+    { "id": 12, "complaint_id": 8, "old_status": null, "new_status": "Pending", "remarks": "Complaint submitted", "changed_by": 2, "changed_at": "2026-12-15 05:21:45" },
+    { "id": 13, "complaint_id": 8, "old_status": "Pending", "new_status": "In Progress", "remarks": "Maintenance team assigned", "changed_by": 1, "changed_at": "2026-12-15 05:21:49" },
+    { "id": 14, "complaint_id": 9, "old_status": null, "new_status": "Pending", "remarks": "Complaint submitted", "changed_by": 2, "changed_at": "2026-12-15 05:22:03" },
+    { "id": 15, "complaint_id": 9, "old_status": "Pending", "new_status": "In Progress", "remarks": "Maintenance team assigned", "changed_by": 1, "changed_at": "2026-12-15 05:22:07" }
+  ]
+}

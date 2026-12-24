@@ -1,0 +1,19 @@
+{
+  "name": "ccms-server",
+  "version": "1.0.0",
+  "description": "Campus Complaint and Maintenance Management System - API server",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "seed": "node src/seed.js",
+    "test": "node --test tests/api.test.js"
+  },
+  "dependencies": {
+    "bcryptjs": "^2.4.3",
+    "campus-complaint-maintenance-system": "file:..",
+    "cors": "^2.8.5",
+    "express": "^4.21.2",
+    "jsonwebtoken": "^9.0.2",
+    "mongodb": "^7.10.0"
+  }
+}
